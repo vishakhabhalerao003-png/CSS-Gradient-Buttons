@@ -230,38 +230,24 @@ header {
 }
 
 .sea-blue {
-    background-image: linear-gradient(
-        to right,
-        #2b5876 0%,
-        #4e4376 51%,
-        #2b5876 100%
+    background-image: linear-gradient(to right,
+        #2b5876 0%, #4e4376 51%, #2b5876 100%
     )
 }
 
 .nimvelo {
-    background-image: linear-gradient(
-        to right,
-        #134e5e 0%,
-        #2b9bc5 51%,
-        #134e5e 100%
+    background-image: linear-gradient(to right,
+	#134e5e 0%, #2b9bc5 51%, #134e5e 100%
     )
 }
 
 .hazel {
-    background-image: linear-gradient(
-        to right,
-        #7b9bd5 0%,
-        #76c9bd 51%,
-        #7b9bd5 100%
+    background-image: linear-gradient(to right, #7b9bd5 0%, #76c9bd 51%, #7b9bd5 100%
     )
 }
 
 .noon {
-    background-image: linear-gradient(
-        to right,
-        #f36b83 0%,
-        #f5a6b7 51%,
-        #8bd4e9 100%
+    background-image: linear-gradient(to right, #f36b83 0%, #f5a6b7 51%, #8bd4e9 100%
     )
 }
 
@@ -292,6 +278,38 @@ header {
 
 .Water {
   background-image: linear-gradient(to right, #348F50 0%, #56B4D3 51%, #348F50 100%);
+}
+
+.lemon {
+  background-image: linear-gradient(to right, #3CA55C 0%, #B5AC49 51%, #3CA55C 100%);
+}
+
+.Monte {
+  background-image: linear-gradient(to right, #CC95C0 0%, #DBD4B4 51%, #CC95C0 100%);
+}
+
+.horizon {
+  background-image: linear-gradient(to right, #003973 0%, #E5E5BE 51%, #003973 100%);
+}
+
+.rose {
+  background-image: linear-gradient(to right, #E55D87 0%, #5FC3E4 51%, #E55D87 100%);
+}
+
+.peach {
+  background-image: linear-gradient(to right, #ED4264 0%, #FFEDBC 51%, #ED4264 100%);
+}
+
+.moon {
+  background-image: linear-gradient(to right, #DAE2F8 0%, #D6A4A4 51%, #DAE2F8 100%);
+}
+
+.clouds {
+  background-image: linear-gradient(to right, #ECE9E6 0%, #FFFFFF 51%, #ECE9E6 100%);
+}
+
+.Steller {
+  background-image: linear-gradient(to right, #7474BF 0%, #348AC7 51%, #7474BF 100%);
 }
 
 .gradient-btn:hover {
