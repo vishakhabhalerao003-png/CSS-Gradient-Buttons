@@ -1,20 +1,427 @@
 * {
-	box-sizing:border-box
+    box-sizing: border-box;
 }
 
 body {
-	margin:0%;
-	padding:0%;
+    margin: 0;
+    padding: 0;
+    color: #202b3a;
+    background: linear-gradient(
+        135deg,
+        hsla(245, 80%, 90%, 0.45),
+        hsla(190, 80%, 90%, 0.45),
+        hsla(320, 70%, 93%, 0.5)
+    )
 }
 
 header {
+    width: 100%;
+    padding: 12px 4%;
+    background: linear-gradient(to right, #d9f3ff, #eee2ff, #f9e2f4);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
 	position:fixed;
-	display:flex
+	top:0%;
+    border-bottom: 1px solid #ded9ed;
 }
 
 .logo {
-	border-radius:10px;
-	padding:6px 12px;
-	background-color:#4776E6;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    width: 30%;
+}
+
+.logo-box {
+    display: inline-block;
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, #08b9ef, #d020f5);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    color: #454565;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navigation a:hover {
+    color: #a52be2;
+}
+
+.request {
+    background: linear-gradient(to right, #08b9ef, #d020f5);
+    color: white;
+    padding: 13px 18px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.request:hover {
+    background: linear-gradient(to right, #d020f5, #08b9ef)
+}
+
+.featured {
+    margin: 6% 20px 4%;
+    padding: 14px 18px;
+    background: linear-gradient(to right, #fff4c9, #ffe3e9);
+    border: 1px solid #eadca8;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    color: #555555;
+    font-size: 14px;
+	
+}
+
+.featured:hover {
+    background: linear-gradient(
+        to right,
+        rgba(255,255,255,0.8),
+        rgba(255,255,255,0.65)
+    )
+}
+
+.featured-label {
+    background: white;
+    padding: 7px 12px;
+    border: 1px solid #e6dfc9;
+    border-radius: 5px;
+    color: #555555;
+    text-decoration: none;
+}
+
+.featured img {
+    width: 18px;
+    height: 18px;
+}
+
+.visit {
+    background: white;
+    padding: 8px 17px;
+    border: 1px solid #eeeeee;
+    border-radius: 7px;
+    color: #555555;
+    text-decoration: none;
+}
+
+.visit:hover {
+    background: #f0eaff;
+    color: #7135b5;
+}
+
+.main-heading {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.main-heading h1 {
+    font-size: 34px;
+    color: #34246b;
+    margin-bottom: 12px;
+}
+
+.main-heading p {
+    color: #62617e;
+    font-size: 17px;
+}
+
+.main-heading h4 {
+    color: #777799;
+}
+
+.liked {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin: 35px 4% 20px;
+    color: #423c72;
+}
+
+.liked i {
+    font-size: 25px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 1%;
+    padding: 0 4%;
+	margin-top:2%
+}
+
+.card {
+    width: 23%;
+    background: linear-gradient(to bottom, #ffffff, #f0efff);
+    border: 1px solid #dedbef;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 18px;
+    color: #30245e;
+}
+
+.card-heading a {
+    color: #30245e;
+	text-decoration:none
+}
+
+.card-heading a:hover {
+    color: #a52be2;
+    text-decoration: underline;
+}
+
+.card-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 22px;
+    color: #242424;
+}
+
+.card-icons i:hover {
+    color: #a52be2;
+}
+
+.preview {
+    height: 165px;
+    background: linear-gradient(135deg, #f5fbff, #edf0fa);
+    border: 1px dashed #d6d6d6;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gradient-btn {
+    margin: 10px;
+    padding: 15px 45px;
+    text-align: center;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+    display: block;
+    outline: none;
+    border: none;
+}
+
+.sea-blue {
+    background-image: linear-gradient(
+        to right,
+        #2b5876 0%,
+        #4e4376 51%,
+        #2b5876 100%
+    )
+}
+
+.nimvelo {
+    background-image: linear-gradient(
+        to right,
+        #134e5e 0%,
+        #2b9bc5 51%,
+        #134e5e 100%
+    )
+}
+
+.hazel {
+    background-image: linear-gradient(
+        to right,
+        #7b9bd5 0%,
+        #76c9bd 51%,
+        #7b9bd5 100%
+    )
+}
+
+.noon {
+    background-image: linear-gradient(
+        to right,
+        #f36b83 0%,
+        #f5a6b7 51%,
+        #8bd4e9 100%
+    )
+}
+
+.Youtube {
+  background-image: linear-gradient(to right, #e52d27 0%, #b31217 51%, #e52d27 100%);
+}
+
+.Energy {
+  background-image: linear-gradient(to right, #16A085 0%, #F4D03F 51%, #16A085 100%);
+}
+
+.Reds {
+  background-image: linear-gradient(to right, #D31027 0%, #EA384D 51%, #D31027 100%);
+}
+
+.sunny {
+  background-image: linear-gradient(to right, #EDE574 0%, #E1F5C4 51%, #EDE574 100%);
+}
+
+.Beach {
+  background-image: linear-gradient(to right, #02AAB0 0%, #00CDAC 51%, #02AAB0 100%);
+}
+
+
+.Purple {
+  background-image: linear-gradient(to right, #DA22FF 0%, #9733EE 51%, #DA22FF 100%);
+}
+
+.Water {
+  background-image: linear-gradient(to right, #348F50 0%, #56B4D3 51%, #348F50 100%);
+}
+
+.gradient-btn:hover {
+    background-position: right center;
+    color: #fff;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.card-bottom button {
+    background: linear-gradient(to right, #ffffff, #f0edff);
+    border: 1px solid #dcd9eb;
+    border-radius: 7px;
+    padding: 9px 12px;
+    color: #555555;
+    font-size: 13px;
+}
+
+.card-bottom button:hover {
+    background: linear-gradient(to right, #e6dcff, #d9f3ff);
+    color: #57309a;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 40px 0 75px;
+}
+
+.pagination button {
+    background: linear-gradient(to bottom, #ffffff, #e5e8ff);
+    border: 1px solid #d8d9e8;
+    border-radius: 7px;
+    padding: 12px 17px;
+    color: #303050;
+    font-size: 15px;
+}
+
+.pagination .active {
+    background: linear-gradient(to right, #182848, #4b6cb7);
+    color: white;
+}
+
+footer {
+    background: #02091e;
+    color: white;
+    padding: 45px 4% 25px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.footer-section {
+    width: 32%;
+}
+
+.footer-section h3 {
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-section p {
+    color: #a6a9b7;
+    font-size: 14px;
+}
+
+.footer-section a {
+    display: block;
+    color: #a6a9b7;
+    text-decoration: none;
+    margin: 22px 0;
+    font-size: 14px;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.social {
+    display: flex;
+    gap: 12px;
+}
+
+.social a {
+    background: #20283b;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.social a:hover {
+    background: #514078;
+    color: white;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-top: 1px solid #20283b;
+    margin-top: 30px;
+    padding-top: 25px;
+    color: #a6a9b7;
+    font-size: 13px;
+}
+
+.footer-bottom a {
+	text-decoration:none;
+	color:#a6a9b7
+}
+
+.footer-bottom a:hover {
 	color:white
+}
+
+.last {
+	width:12%;
+	margin-left:23%
 }
